@@ -29,7 +29,7 @@ invoices first". Remove the credit first. See **[Applying credit](/applying-cred
 
 | Part | How |
 |---|---|
-| **Line items** | Click **New Blank Line**, or add lines from your **Product Item** or **Product Category** lists. Edit the description, quantity, unit and rate, or delete a line. |
+| **Line items** | Click **New Line**, or add lines from your **Product Item** or **Product Category** lists. Edit the description, quantity, unit and rate, or delete a line. |
 | **Taxes** | Choose **Inline Tax** (a tax rate per line) or **Summary Tax** (taxes on the total). Changing the tax mode refreshes the page. |
 | **Discounts** and **Adjustments** | The same as on invoices. |
 | **Date**, **Reason** | In the details at the top. |
