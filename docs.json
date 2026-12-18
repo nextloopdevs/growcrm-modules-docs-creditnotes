@@ -1,0 +1,41 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - Credit Notes",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started",
+          "settings"
+        ]
+      },
+      {
+        "group": "Credit Notes",
+        "pages": [
+          "creating-credit-notes",
+          "editing-credit-notes",
+          "issuing-and-emailing",
+          "applying-credit",
+          "voiding-and-deleting",
+          "credit-notes-list"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "invoices-and-reports",
+          "client-portal",
+          "statuses",
+          "emails"
+        ]
+      }
+    ]
+  }
+}
